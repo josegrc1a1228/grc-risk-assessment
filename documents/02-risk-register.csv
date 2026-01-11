@@ -1,0 +1,11 @@
+Risk ID,Risk Title,Description,Threat Scenario,Impact Area,Likelihood,Impact,Score,Existing Controls,Framework Mapping,Mitigation,Priority
+1,Weak IAM Controls,Passwords only used on internal apps,MFA bypass could lead to account takeover,Confidentiality,4,4,16,MFA only on VPN,NIST PR.AC; ISO A.5.11,Enforce MFA on all internal apps,High
+2,Slow Endpoint Patching,Systems 30-60 days behind,Exploitation of unpatched vulnerabilities,Integrity,3,4,12,Basic patching,NIST PR.IP; ISO A.8.8,Set patch SLAs + automation,Medium
+3,Flat Network Segmentation,Workstations can reach toll systems,Lateral movement by attacker,Integrity,4,5,20,Firewalls only,NIST PR.AC; CIS 3,Implement segmentation,High
+4,Insufficient Logging Logs collected but never analyzed,No alerting = breach stays invisible,Confidentiality,4,4,16,Central syslog,NIST DE.CM; ISO A.8.16,Enable alerts + SIEM-lite,High
+5,Vendor Risk Weaknesses,Vendor not assessed yearly,Vendor breach exposes STS data,Confidentiality,3,5,15,Contracts only,NIST ID.SC; ISO A.5.20,Start vendor risk assessments,High
+6,Poor Offboarding Process,Accounts stay active after terminations,Attackers could use stale accounts,Integrity,3,4,12,HR emails IT,NIST PR.AC; ISO A.5.18,Automate deprovisioning,Medium
+7,No Formal Incident Response,Team responds informally,Delayed response increases damages,Availability,3,4,12,None,NIST RS; ISO A.5.29,Create IR plan + run tabletop,Medium
+8,Backup Recovery Not Tested,Backups exist but untested,Recovery fails after major outage,Availability,2,5,10,Backups present,NIST RC; ISO A.8.13,Run recovery tests,Medium
+9,Shadow IT,Employees using personal cloud storage,Data leakage,Confidentiality,3,3,9,None,ISO A.5.10,Block cloud storage + offer alternative,Low
+10,Weak Security Awareness,Staff forget security basics,Social engineering success,Confidentiality,2,4,8,Annual training,NIST PR.AT,Add phishing simulations,Low
